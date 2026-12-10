@@ -820,7 +820,7 @@ export default function HomePage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs sm:text-sm font-semibold text-black">
           <p>
             Loomi Project — Dibuat oleh{" "}
-            <span className="font-extrabold">Nayla Nur Fazrianti</span> (NIM:{" "}
+            <span className="font-extrabold">Nayla Nur Fazrianti 05SIFP013</span> (NIM:{" "}
             <span className="font-extrabold">24011700916</span>)
           </p>
           <p className="font-extrabold">
